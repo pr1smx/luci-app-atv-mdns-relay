@@ -1,0 +1,14 @@
+{
+	"admin/services/atv-mdns-relay": {
+		"title": "Apple TV 跨网发现",
+		"order": 90,
+		"action": {
+			"type": "view",
+			"path": "atv-mdns-relay"
+		},
+		"depends": {
+			"acl": [ "luci-app-atv-mdns-relay" ],
+			"uci": { "atv-mdns-relay": true }
+		}
+	}
+}

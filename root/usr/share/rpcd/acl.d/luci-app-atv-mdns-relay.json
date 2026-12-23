@@ -1,0 +1,17 @@
+{
+	"luci-app-atv-mdns-relay": {
+		"description": "Grant UCI and service access for luci-app-atv-mdns-relay",
+		"read": {
+			"ubus": {
+				"service": [ "list" ]
+			},
+			"uci": [ "atv-mdns-relay" ],
+			"file": {
+				"/sbin/logread": [ "exec" ]
+			}
+		},
+		"write": {
+			"uci": [ "atv-mdns-relay" ]
+		}
+	}
+}

@@ -1,0 +1,7 @@
+dist/
+bin/
+*.ipk
+*.tar.gz
+*.exe
+/atv-mdns-relay
+.DS_Store
